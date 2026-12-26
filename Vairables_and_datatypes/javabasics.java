@@ -1,0 +1,9 @@
+
+public class javabasics {
+    public static void main(String args[]){
+        System.out.println("Hello World");
+    
+    }
+    
+}
+//boiler plate code for java 
